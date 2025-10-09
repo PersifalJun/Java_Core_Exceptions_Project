@@ -1,71 +1,59 @@
 package library;
-
-
-import library.exceptions.NumberFormatException;
+import library.exceptions.ItemNotFoundException;
+import library.exceptions.NoAvailableCopiesException;
+import library.model.Book;
 import library.repository.Library;
 import library.service.Librarian;
 import java.util.Scanner;
 
 public class Main {
-    private static Scanner scanner = new Scanner(System.in);
-    private static Library library = new Library();
-    private static Librarian librarian = new Librarian(library);
-    public static void main(String[] args) throws NumberFormatException{
-
-
+    private static final Library library = new Library();
+    private final static Scanner scanner = new Scanner(System.in);
+    private static final Librarian librarian = new Librarian(library);
+    public static void main(String[] args) {
         System.out.println("Выберите действие:" +"\n1-Вывести каталог"+
                 "\n2-Добавить объект"+"\n3-Выдать объект"+
                 "\n4-Вернуть объект" +"\n5-Выход");
-
-
         boolean running = true;
-
         while(running){
+            try {
                 int choice = Integer.parseInt(scanner.nextLine());
-                switch(choice){
-
-                    case 1 :
-                        librarian.getAll();
-                        break;
-
-                    case 2 :
-                        System.out.println("Введите название книги для пополнения библиотеки ассортиментом: ");
-                        String title = scanner.nextLine();
-                        System.out.println("Введите автора книги: ");
-                        String author = scanner.nextLine();
-                        System.out.println("Введите количество копий книги: ");
-                        int copies = Integer.parseInt(scanner.nextLine());
-                        librarian.add(title,author,copies);
-                        break;
-
-
-                    case 3 :
+                switch (choice) {
+                    case 1 -> librarian.getAll();
+                    case 2 -> {
+                        librarian.setData();
+                        Book book = librarian.get();
+                        if(!librarian.contains(book)){
+                            librarian.add(book);
+                        }
+                        else{
+                            librarian.updateCopies(book);
+                        }
+                    }
+                    case 3 -> {
                         System.out.println("Введите название книги для выдачи: ");
                         String titleToTake = scanner.nextLine();
                         librarian.take(titleToTake);
-                        break;
-
-
-                    case 4 :
+                    }
+                    case 4 -> {
                         System.out.println("Введите название книги для возврата: ");
                         String titleToReturn = scanner.nextLine();
                         librarian.returnBook(titleToReturn);
-                        break;
-
-
-                    case 5 :
+                    }
+                    case 5 -> {
                         System.out.println("Выход");
                         running = false;
-                        break;
-                    default:
-                        throw new NumberFormatException("Вы ввели несуществующий пункт меню");
-
+                    }
+                    default-> throw new NumberFormatException("Вы ввели несуществующий пункт меню");
                 }
             }
-
-
-
-
-
+            catch(NullPointerException ex){
+                System.out.println("Не определено значение выбора!");
+            } catch (NoAvailableCopiesException e) {
+                System.out.println(e.getMessage());
+            } catch (ItemNotFoundException e) {
+                System.out.println(e.getMessage());
+            }
+        }
     }
 }

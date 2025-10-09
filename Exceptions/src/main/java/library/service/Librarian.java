@@ -1,31 +1,35 @@
 package library.service;
-
-
+import library.exceptions.ItemNotFoundException;
+import library.exceptions.NoAvailableCopiesException;
+import library.model.Book;
 import library.repository.Library;
-import lombok.AllArgsConstructor;
-import lombok.SneakyThrows;
+import lombok.RequiredArgsConstructor;
 
-@AllArgsConstructor
+@RequiredArgsConstructor
 public class Librarian {
     private final Library library;
 
-    @SneakyThrows
-    public void getAll() {
+    public void getAll() throws ItemNotFoundException {
         library.getAllBooks();
     }
-
-    public void add(String title,String author,int copies){
-        library.addBook(title,author,copies);
+    public void add(Book book) {
+        library.addBook(book);
     }
-    @SneakyThrows
-    public void take(String title){
-        library.takeBook(title);
-    }
+    public void take(String title) throws NoAvailableCopiesException, ItemNotFoundException {library.takeBook(title);}
 
-    @SneakyThrows
-    public void returnBook(String title){
+    public void returnBook(String title) throws ItemNotFoundException {
         library.returnBook(title);
     }
-
-
+    public boolean contains(Book book){
+        return library.containsBook(book);
+    }
+    public void setData(){
+        library.setBookData();
+    }
+    public void updateCopies(Book book){
+        library.updateBookCopies(book);
+    }
+    public Book get(){
+        return library.getBook();
+    }
 }
