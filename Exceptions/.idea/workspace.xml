@@ -4,43 +4,66 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="72acf7cd-061e-400f-9166-a0712830e234" name="Changes" comment="" />
+    <list default="true" id="72acf7cd-061e-400f-9166-a0712830e234" name="Changes" comment="Прописан класс Book, создан репозиторный класс Library со всеми методами,создан сервисный класс Librarian, созданы классы с исключениями">
+      <change afterPath="$PROJECT_DIR$/src/main/java/library/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/library/exceptions/NumberFormatException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/library/repository/Library.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/library/repository/Library.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "PersifalJun"
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$/.." value="master" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;PersifalJun&quot;
   }
-}]]></component>
+}</component>
   <component name="GithubPullRequestsUISettings"><![CDATA[{
   "selectedUrlAndAccountId": {
-    "url": "https://github.com/PersifalJun/Java_Core_Collections_Project.git",
+    "url": "https://github.com/PersifalJun/Java_Core_Exceptions_Project.git",
     "accountId": "2e320fc9-c063-4084-98f4-166a1764688e"
   }
 }]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 0
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
   <component name="ProjectId" id="33dbph5QBt2t1niIrHsRRzlQd1D" />
   <component name="ProjectViewState">
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.Main.executor": "Debug",
     "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "homework-branch",
+    "git-widget-placeholder": "home-branch-exceptions",
     "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
     "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
     "vue.rearranger.settings.migration": "true"
   }
@@ -61,7 +84,25 @@
       <option name="presentableId" value="Default" />
       <updated>1759650085080</updated>
       <workItem from="1759650086050" duration="117000" />
+      <workItem from="1759650208083" duration="15452000" />
     </task>
+    <task id="LOCAL-00001" summary="init commit">
+      <option name="closed" value="true" />
+      <created>1759650261770</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1759650261770</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Прописан класс Book, создан репозиторный класс Library со всеми методами,создан сервисный класс Librarian, созданы классы с исключениями">
+      <option name="closed" value="true" />
+      <created>1759658601620</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1759658601620</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -82,5 +123,8 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/../.." />
     </ignored-roots>
+    <MESSAGE value="init commit" />
+    <MESSAGE value="Прописан класс Book, создан репозиторный класс Library со всеми методами,создан сервисный класс Librarian, созданы классы с исключениями" />
+    <option name="LAST_COMMIT_MESSAGE" value="Прописан класс Book, создан репозиторный класс Library со всеми методами,создан сервисный класс Librarian, созданы классы с исключениями" />
   </component>
 </project>
